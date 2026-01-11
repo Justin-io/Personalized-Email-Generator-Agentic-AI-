@@ -13,14 +13,14 @@ The system follows a modern **Agentic Workflow**:
 
 ```mermaid
 graph TD
-    User[👤 User] -->|1. Submit URL & Product| UI[🖥️ Frontend (Next.js)]
-    UI -->|2. REST API Request| API[⚙️ Backend (FastAPI)]
+    User[👤 User] -->|1. Submit URL & Product| UI["🖥️ Frontend (Next.js)"]
+    UI -->|2. REST API Request| API["⚙️ Backend (FastAPI)"]
     
     subgraph "Backend Intelligence"
         API -->|3. Trigger Research| Agent[🕵️ Research Agent]
         Agent -->|4. Search ("site:linkedin.com")| DDG[🦆 DuckDuckGo Search]
         DDG -->|5. Raw HTML/Snippets| Agent
-        Agent -->|6. Profile Extraction| LLM[🧠 OpenRouter (Llama 3.2)]
+        Agent -->|6. Profile Extraction| LLM["🧠 OpenRouter (Llama 3.2)"]
         
         API -->|7. Generate Strategy| LLM
         LLM -->|8. Create Icebreaker & Draft| Email[📧 Email Content]
