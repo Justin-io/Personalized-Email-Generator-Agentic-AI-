@@ -18,7 +18,7 @@ graph TD
     
     subgraph "Backend Intelligence"
         API -->|3. Trigger Research| Agent[🕵️ Research Agent]
-        Agent -->|4. Search ("site:linkedin.com")| DDG[🦆 DuckDuckGo Search]
+        Agent -->|4. Search site:linkedin.com| DDG[🦆 DuckDuckGo Search]
         DDG -->|5. Raw HTML/Snippets| Agent
         Agent -->|6. Profile Extraction| LLM["🧠 OpenRouter (Llama 3.2)"]
         
